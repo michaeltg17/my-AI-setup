@@ -10,16 +10,11 @@
 
 ## The inference and model
 
-Just use Strata with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and normal usage 120GB are used. I use Windows.
-
-- Clone [Niko1221/Strata](https://github.com/Niko1221/Strata)
-- Double-click `START-HERE.bat`
-- Follow the steps. It'll download the model and required files.
-- Update later with `strata update` command.
+Use [Strata](https://github.com/Niko1221/Strata) with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and normal usage 120GB are used. I use Windows.
 
 ## The harness
 
-Just use [OpenCode](https://github.com/anomalyco/opencode) with [`opencode.json`](opencode.json).
+Use [OpenCode](https://github.com/anomalyco/opencode) with [`opencode.json`](opencode.json).
 
 ### Web search
 
