@@ -15,7 +15,7 @@ Just use Strata with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and norma
 - Clone [Niko1221/Strata](https://github.com/Niko1221/Strata)
 - Double-click `START-HERE.bat`
 - Follow the steps. It'll download the model and required files.
-- Update later with `strata update`.
+- Update later with `strata update` command.
 
 ## The harness
 
