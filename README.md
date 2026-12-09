@@ -14,7 +14,7 @@ I use [Strata](https://github.com/Niko1221/Strata) terminal with `Qwen3.8-Flash-
 
 ## The harness
 
-Use [OpenCode](https://github.com/anomalyco/opencode) terminal with [`opencode.json`](opencode.json).
+I use [OpenCode](https://github.com/anomalyco/opencode) terminal with [`opencode.json`](opencode.json).
 
 ### Web search
 
