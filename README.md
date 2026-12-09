@@ -4,7 +4,7 @@
 
 - **CPU:** AMD Ryzen 7 9800X3D
 - **GPU:** 2× NVIDIA GeForce RTX 3090 24 GB (ASUS ROG Strix + MSI SUPRIM X) — 48 GB VRAM total
-- **RAM:** 128 GB DDR5-5600 (2× 64 GB, dual channel)
+- **RAM:** 128 GB DDR5-5600 (2× 64 GB)
 - **Motherboard:** Gigabyte B850 AI TOP
 - **Storage:** Samsung 990 EVO Plus 4 TB NVMe
 
@@ -15,7 +15,7 @@ Just use Strata with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and norma
 - Clone [Niko1221/Strata](https://github.com/Niko1221/Strata)
 - Double-click `START-HERE.bat`
 - Follow the steps. It'll download the model and required files.
-- Update later with `UPDATE.bat`.
+- Update later with `strata update`.
 
 ## The harness
 
