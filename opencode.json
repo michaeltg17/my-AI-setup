@@ -11,15 +11,14 @@
       },
       "models": {
         "Qwen3.8-Flash-Next-IQ3_S": {
-          "name": "Qwen3.8-Flash-Next-IQ3_S",
           "capabilities": {
             "tools": true,
             "input": ["text", "image"],
             "output": ["text"]
           },
           "limit": {
-            "context": 200000,
-            "output": 65536
+            "context": 204800,
+            "output": 204792
           }
         }
       }
@@ -33,7 +32,7 @@
         "type": "local",
         "command": ["mcp-searxng"],
         "environment": {
-          "SEARXNG_URL": "http://192.168.1.46:8081",
+          "SEARXNG_URL": "http://192.168.1.50:8081",
           "SEARXNG_TIMEOUT_MS": "30000"
         }
       }
