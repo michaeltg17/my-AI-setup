@@ -10,11 +10,11 @@
 
 ## The inference and model
 
-Use [Strata](https://github.com/Niko1221/Strata) with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and normal usage 120GB are used. I use Windows.
+I use [Strata](https://github.com/Niko1221/Strata) terminal with `Qwen3.8-Flash-Next`. Quant IQ3_S. With some VM's and normal usage 120GB are used. I use Windows.
 
 ## The harness
 
-Use [OpenCode](https://github.com/anomalyco/opencode) with [`opencode.json`](opencode.json).
+Use [OpenCode](https://github.com/anomalyco/opencode) terminal with [`opencode.json`](opencode.json).
 
 ### Web search
 
