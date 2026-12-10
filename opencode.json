@@ -25,17 +25,5 @@
     }
   },
   "model": "local/Qwen3.8-Flash-Next-IQ3_S",
-  "websearch": false,
-  "mcp": {
-    "servers": {
-      "searxng": {
-        "type": "local",
-        "command": ["mcp-searxng"],
-        "environment": {
-          "SEARXNG_URL": "http://192.168.1.50:8081",
-          "SEARXNG_TIMEOUT_MS": "30000"
-        }
-      }
-    }
-  }
+  "websearch": false
 }
